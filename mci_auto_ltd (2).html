@@ -1,0 +1,1383 @@
+<!DOCTYPE html>
+<html lang="bg" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCI Auto LTD | Директен внос на автомобили от САЩ и Канада — Пловдив</title>
+    <!-- Зареждане на Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Зареждане на Google Fonts: Chakra Petch (спортни заглавия) & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Икони Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Chakra Petch', 'sans-serif'],
+                    },
+                    colors: {
+                        voidblack: '#050507',
+                        charcoal: '#0D0D12',
+                        armor: '#15151C',
+                        crimson: {
+                            500: '#EF233C',
+                            600: '#D90429',
+                            700: '#A4061E',
+                            800: '#8D0801',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Дълбок обсидиан с карбонова микро-текстура и хром/червени акценти */
+        .carbon-bg {
+            background-color: #050507;
+            background-image: 
+                radial-gradient(rgba(217, 4, 41, 0.09) 1px, transparent 0),
+                linear-gradient(45deg, #0b0b0f 25%, transparent 25%, transparent 75%, #0b0b0f 75%, #0b0b0f),
+                linear-gradient(-45deg, #0b0b0f 25%, transparent 25%, transparent 75%, #0b0b0f 75%, #0b0b0f);
+            background-size: 24px 24px, 12px 12px, 12px 12px;
+        }
+        /* Остри скосени ъгли за моторспорт визия */
+        .cut-corner {
+            clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px));
+        }
+        .cut-corner-sm {
+            clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+        }
+        .red-glow {
+            box-shadow: 0 0 28px -3px rgba(217, 4, 41, 0.5);
+        }
+        .red-glow-hover:hover {
+            box-shadow: 0 0 36px -2px rgba(217, 4, 41, 0.65);
+        }
+        /* Полиран хром / сребрист металик като в официалното лого */
+        .metallic-text {
+            background: linear-gradient(180deg, #FFFFFF 0%, #D8DCE3 45%, #8C939E 85%, #E4E7EC 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .metallic-crimson {
+            background: linear-gradient(180deg, #FF3B5C 0%, #D90429 52%, #8D0801 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .chrome-card {
+            background: linear-gradient(180deg, rgba(24, 24, 32, 0.96) 0%, rgba(9, 9, 13, 0.98) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 18px 40px -15px rgba(0, 0, 0, 0.9);
+        }
+        .chrome-card:hover {
+            border-color: rgba(217, 4, 41, 0.75);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 0 32px -4px rgba(217, 4, 41, 0.45);
+        }
+    </style>
+</head>
+<body class="bg-voidblack text-gray-100 font-sans antialiased selection:bg-crimson-600 selection:text-white overflow-x-hidden">
+
+    <!-- ==================== НАВИГАЦИОННА ЛЕНТА (HEADER) ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-voidblack/95 backdrop-blur-md border-b border-white/15">
+        <!-- Хром + кармин лазерна линия отгоре -->
+        <div class="h-1 w-full bg-gradient-to-r from-zinc-400 via-crimson-600 to-zinc-300"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Официално кръгло лого MCI AUTO LTD с хром/червен ринг -->
+                <a href="#home" class="flex items-center gap-3.5 group">
+                    <div class="relative w-14 h-14 rounded-full p-[2px] bg-gradient-to-b from-white via-zinc-400 to-zinc-600 shadow-lg shadow-crimson-600/40 group-hover:scale-105 transition-transform shrink-0">
+                        <div class="w-full h-full rounded-full p-[2px] bg-crimson-600 overflow-hidden relative flex items-center justify-center">
+                            <img src="784079561_122097026943455523_5151137277514828845_n.jpg"
+                                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                 alt="MCI Auto LTD Лого"
+                                 class="w-full h-full object-cover rounded-full bg-voidblack relative z-10">
+                            <!-- Високопрецизна SVG реконструкция на емблемата при липса на локален файл -->
+                            <svg class="hidden w-full h-full rounded-full bg-voidblack" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="navChrome" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#FFFFFF"/>
+                                        <stop offset="50%" stop-color="#C8CDD4"/>
+                                        <stop offset="100%" stop-color="#6E7580"/>
+                                    </linearGradient>
+                                    <linearGradient id="navRed" x1="0" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#FF3B5C"/>
+                                        <stop offset="55%" stop-color="#D90429"/>
+                                        <stop offset="100%" stop-color="#8D0801"/>
+                                    </linearGradient>
+                                </defs>
+                                <rect width="200" height="200" fill="#050507"/>
+                                <!-- Канадски акцент отгоре -->
+                                <path d="M30 55 Q100 10 170 55 L155 82 Q100 50 45 82 Z" fill="#8D0801" opacity="0.85"/>
+                                <path d="M100 22 L106 38 L120 35 L112 48 L122 54 L105 56 L104 68 L96 68 L95 56 L78 54 L88 48 L80 35 L94 38 Z" fill="#D90429"/>
+                                <!-- Силует на спортен автомобил -->
+                                <path d="M26 88 Q75 56 135 64 Q165 69 178 84 Q142 74 96 76 Q55 78 26 88 Z" fill="url(#navChrome)"/>
+                                <path d="M55 68 Q98 48 148 63" stroke="#D90429" stroke-width="3" fill="none"/>
+                                <!-- Надпис M C I -->
+                                <text x="24" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="54" fill="url(#navChrome)">M</text>
+                                <text x="82" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="54" fill="url(#navRed)">C</text>
+                                <text x="132" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="54" fill="url(#navChrome)">I</text>
+                                <!-- Лазерни червени линии и AUTO LTD -->
+                                <line x1="22" y1="151" x2="46" y2="151" stroke="#D90429" stroke-width="2.5"/>
+                                <text x="100" y="156" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="16" letter-spacing="3" fill="url(#navChrome)">AUTO LTD</text>
+                                <line x1="154" y1="151" x2="178" y2="151" stroke="#D90429" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="flex flex-col">
+                        <div class="font-display text-2xl sm:text-[28px] font-bold italic tracking-wider leading-none uppercase flex items-center">
+                            <span class="metallic-text">M</span><span class="metallic-crimson">C</span><span class="metallic-text">I</span>
+                        </div>
+                        <div class="flex items-center gap-1.5 mt-1">
+                            <span class="w-4 h-[2px] bg-crimson-600"></span>
+                            <span class="text-[10px] sm:text-[11px] font-display font-bold italic uppercase tracking-[0.26em] metallic-text">
+                                AUTO LTD
+                            </span>
+                            <span class="w-4 h-[2px] bg-crimson-600"></span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Десктоп меню -->
+                <nav class="hidden lg:flex items-center gap-7">
+                    <a href="#home" class="text-xs font-bold uppercase tracking-wider text-zinc-300 hover:text-crimson-500 transition-colors">Начало</a>
+                    <a href="#inventory" class="text-xs font-bold uppercase tracking-wider text-zinc-300 hover:text-crimson-500 transition-colors">Налични автомобили</a>
+                    <a href="#calculator" class="text-xs font-bold uppercase tracking-wider text-zinc-300 hover:text-crimson-500 transition-colors">Калкулатор внос</a>
+                    <a href="#process" class="text-xs font-bold uppercase tracking-wider text-zinc-300 hover:text-crimson-500 transition-colors">Процес в 4 стъпки</a>
+                    <a href="#contact" class="text-xs font-bold uppercase tracking-wider text-zinc-300 hover:text-crimson-500 transition-colors">Контакти</a>
+                </nav>
+
+                <!-- Бутон за директно обаждане и мобилен бутон -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:0878733133" class="hidden sm:inline-flex items-center gap-2.5 bg-gradient-to-b from-crimson-500 via-crimson-600 to-crimson-800 hover:brightness-110 text-white font-display font-bold uppercase tracking-wider text-sm px-5 py-3 cut-corner-sm border border-white/25 red-glow transition-all active:scale-95">
+                        <i data-lucide="phone-call" class="w-4 h-4"></i>
+                        <span>0878 733 133</span>
+                    </a>
+
+                    <!-- Мобилно меню бутон -->
+                    <button id="mobile-menu-btn" aria-label="Отвори меню" class="lg:hidden p-3 rounded-lg bg-armor border border-white/15 text-gray-200 hover:text-crimson-500 transition-colors">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мобилна навигация -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-charcoal border-b border-crimson-600/40 px-4 pt-3 pb-6 space-y-2">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-gray-200 hover:bg-armor hover:text-crimson-500">Начало</a>
+            <a href="#inventory" class="mobile-link block px-4 py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-gray-200 hover:bg-armor hover:text-crimson-500">Налични автомобили</a>
+            <a href="#calculator" class="mobile-link block px-4 py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-gray-200 hover:bg-armor hover:text-crimson-500">Калкулатор внос</a>
+            <a href="#process" class="mobile-link block px-4 py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-gray-200 hover:bg-armor hover:text-crimson-500">Процес в 4 стъпки</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-lg text-sm font-bold uppercase tracking-wider text-gray-200 hover:bg-armor hover:text-crimson-500">Контакти</a>
+            <div class="pt-2">
+                <a href="tel:0878733133" class="flex items-center justify-center gap-2 w-full bg-crimson-600 text-white font-display font-bold uppercase tracking-wider py-3.5 cut-corner-sm">
+                    <i data-lucide="phone-call" class="w-5 h-5"></i>
+                    <span>Обади се: 0878 733 133</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO СЕКЦИЯ ==================== -->
+    <section id="home" class="relative pt-28 pb-20 lg:pt-32 lg:pb-24 overflow-hidden carbon-bg border-b border-white/15">
+        <!-- Агресивни карминово-червени светлинни отблясъци -->
+        <div class="absolute -top-20 -left-20 w-[620px] h-[500px] bg-crimson-600/25 blur-[155px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-0 w-[650px] h-[450px] bg-crimson-800/20 blur-[145px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- ОФИЦИАЛЕН ПАНОРАМЕН БРАНД БАНЕР С ХРОМ И КАРМИН ЕСТЕТИКА -->
+            <div class="mb-12 relative cut-corner overflow-hidden border border-white/20 bg-voidblack shadow-2xl red-glow group">
+                <div class="relative w-full overflow-hidden">
+                    <img src="780917516_122097026943455523_3510995030204171332_n.jpg"
+                         onerror="this.style.display='none'; document.getElementById('hero-banner-fallback').classList.remove('hidden');"
+                         alt="MCI Auto LTD — Директен внос от САЩ и Канада"
+                         class="w-full h-[230px] sm:h-[340px] md:h-[420px] lg:h-[480px] object-cover object-center group-hover:scale-[1.015] transition-transform duration-700">
+                    
+                    <!-- Пълномащабен хром-кармин бранд банер при липса на локално изображение -->
+                    <div id="hero-banner-fallback" class="hidden relative w-full py-12 sm:py-16 px-6 sm:px-12 bg-gradient-to-r from-[#2b0308] via-[#050507] to-[#0a0c12] overflow-hidden">
+                        <div class="absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-crimson-700/35 to-transparent pointer-events-none"></div>
+                        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 28px 28px;"></div>
+                        <div class="relative z-10 flex flex-col items-center text-center max-w-4xl mx-auto">
+                            <!-- Векторен спортен силует от логото -->
+                            <svg class="w-64 sm:w-80 h-14 sm:h-16 mb-1" viewBox="0 0 400 70" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="bannerChrome" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="#9CA3AF"/>
+                                        <stop offset="50%" stop-color="#FFFFFF"/>
+                                        <stop offset="100%" stop-color="#9CA3AF"/>
+                                    </linearGradient>
+                                </defs>
+                                <path d="M12 56 Q125 8 275 24 Q345 32 388 48 Q310 34 210 36 Q105 38 12 56 Z" fill="url(#bannerChrome)"/>
+                                <path d="M115 26 Q215 -4 335 28 Q275 18 205 20 Q155 21 115 26 Z" fill="#D90429"/>
+                            </svg>
+                            <div class="font-display text-6xl sm:text-8xl font-bold italic tracking-wider leading-none uppercase flex items-center select-none drop-shadow-[0_6px_24px_rgba(0,0,0,0.95)]">
+                                <span class="metallic-text">M</span><span class="metallic-crimson">C</span><span class="metallic-text">I</span>
+                            </div>
+                            <div class="flex items-center justify-center gap-3 sm:gap-5 mt-2 w-full">
+                                <span class="h-[3px] w-12 sm:w-20 bg-gradient-to-r from-transparent to-crimson-600"></span>
+                                <span class="font-display text-xl sm:text-3xl font-bold italic uppercase tracking-[0.35em] metallic-text">AUTO LTD</span>
+                                <span class="h-[3px] w-12 sm:w-20 bg-gradient-to-l from-transparent to-crimson-600"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Фино преливане по краищата към фона -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-voidblack via-transparent to-voidblack/25 pointer-events-none"></div>
+                    <div class="absolute inset-y-0 left-0 w-8 sm:w-16 bg-gradient-to-r from-voidblack/80 to-transparent pointer-events-none"></div>
+                    <div class="absolute inset-y-0 right-0 w-8 sm:w-16 bg-gradient-to-l from-voidblack/80 to-transparent pointer-events-none"></div>
+                </div>
+
+                <!-- Официална лента с 4-те ценности и слогана от банера -->
+                <div class="bg-gradient-to-r from-voidblack via-[#0e0e14] to-voidblack border-t border-white/15 px-4 sm:px-8 py-4 flex flex-col items-center justify-center gap-2.5">
+                    <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-xs sm:text-sm font-display font-bold uppercase tracking-[0.22em] text-zinc-100">
+                        <span class="text-crimson-600 text-base">&#127809;</span>
+                        <span class="metallic-text">КАЧЕСТВО</span>
+                        <span class="text-crimson-600">|</span>
+                        <span class="metallic-text">ДОВЕРИЕ</span>
+                        <span class="text-crimson-600">|</span>
+                        <span class="metallic-text">КОРЕКТНОСТ</span>
+                        <span class="text-crimson-600">|</span>
+                        <span class="metallic-text">ПРОИЗВОДИТЕЛНОСТ</span>
+                        <span class="text-crimson-600 text-base">&#127809;</span>
+                    </div>
+                    <div class="w-full max-w-2xl h-[1px] bg-gradient-to-r from-transparent via-crimson-600 to-transparent"></div>
+                    <p class="font-display text-xs sm:text-base font-bold italic uppercase tracking-[0.16em] text-white text-center">
+                        ДВИЖЕНИ ОТ <span class="text-crimson-500">СТРАСТ</span>. ДОСТАВЕНИ С <span class="text-crimson-500">ГРИЖА</span>.
+                    </p>
+                </div>
+
+                <!-- 4-те бранд гаранции от долната лента на официалния банер -->
+                <div class="bg-gradient-to-r from-[#09090d] via-[#120609] to-[#1a0509] border-t border-crimson-600/50 px-4 sm:px-8 py-4">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 items-center">
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full border border-crimson-600/70 bg-crimson-600/15 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="shield-check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-display text-[11px] sm:text-xs font-bold uppercase tracking-wider text-zinc-100 leading-tight">ПРЕМИУМ<br>АВТОМОБИЛИ</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full border border-crimson-600/70 bg-crimson-600/15 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="handshake" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-display text-[11px] sm:text-xs font-bold uppercase tracking-wider text-zinc-100 leading-tight">НАДЕЖДНО<br>ОБСЛУЖВАНЕ</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full border border-crimson-600/70 bg-crimson-600/15 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="award" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-display text-[11px] sm:text-xs font-bold uppercase tracking-wider text-zinc-100 leading-tight">ДОВОЛНИ<br>КЛИЕНТИ</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-9 h-9 rounded-full border border-crimson-600/70 bg-crimson-600/15 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="globe" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-display text-[11px] sm:text-xs font-bold uppercase tracking-wider text-zinc-100 leading-tight">ОТ КАНАДА<br>ЗА ВАС</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Лява колона: Хром-кармин заглавия, статистики и CTA -->
+                <div class="lg:col-span-7 space-y-7">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 bg-armor border border-white/15 border-l-4 border-l-crimson-600 text-zinc-200 text-xs sm:text-sm font-bold uppercase tracking-wider">
+                        <span class="w-2 h-2 bg-crimson-600 animate-ping"></span>
+                        <span>ДИРЕКТЕН ВНОС ОТ САЩ И КАНАДА &bull; ПЛОВДИВ / БРАНИПОЛЕ</span>
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-[54px] font-bold italic uppercase tracking-tight leading-[1.06]">
+                        <span class="metallic-text">БЕЗКОМПРОМИСНА МОЩ И</span> <span class="metallic-crimson">ПРОВЕРЕНА ИСТОРИЯ</span> <span class="metallic-text">ДО КЛЮЧ В БЪЛГАРИЯ</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-2xl border-l-2 border-crimson-600 pl-4">
+                        <strong class="text-white">MCI Auto LTD</strong> доставя подбрани спортни, луксозни и електрически автомобили директно от <strong class="text-crimson-500">Copart, IAAI и Manheim</strong>. Пълна CARFAX проверка, морска логистика, митница, ДДС и Технотест — готови за регистрация в КАТ.
+                    </p>
+
+                    <!-- Мощни статистики с хром рамка -->
+                    <div class="grid grid-cols-3 gap-3 sm:gap-5 pt-2">
+                        <div class="chrome-card border-t-2 border-t-crimson-600 p-4 cut-corner-sm">
+                            <p class="font-display text-2xl sm:text-3xl font-bold metallic-text">100<span class="text-crimson-600">%</span></p>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mt-1">CARFAX Проверка</p>
+                        </div>
+
+                        <div class="chrome-card border-t-2 border-t-crimson-600 p-4 cut-corner-sm">
+                            <p class="font-display text-2xl sm:text-3xl font-bold metallic-text">0<span class="text-crimson-600">%</span></p>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mt-1">Мито за EV</p>
+                        </div>
+
+                        <div class="chrome-card border-t-2 border-t-crimson-600 p-4 cut-corner-sm">
+                            <p class="font-display text-2xl sm:text-3xl font-bold metallic-text">45-60</p>
+                            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-400 mt-1">Дни доставка</p>
+                        </div>
+                    </div>
+
+                    <!-- Два агресивни бутона -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-3">
+                        <a href="#inventory" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-crimson-500 via-crimson-600 to-crimson-800 hover:brightness-110 text-white font-display font-bold uppercase tracking-wider text-base px-8 py-4 cut-corner-sm border border-white/25 red-glow red-glow-hover transition-all">
+                            <i data-lucide="flame" class="w-5 h-5"></i>
+                            <span>Налични автомобили</span>
+                        </a>
+                        <a href="#calculator" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-b from-zinc-800 to-voidblack hover:from-zinc-700 text-white border border-white/25 hover:border-crimson-500 font-display font-bold uppercase tracking-wider text-base px-8 py-4 cut-corner-sm transition-all">
+                            <i data-lucide="calculator" class="w-5 h-5 text-crimson-500"></i>
+                            <span>Калкулатор внос</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Дясна колона: Официалната кръгла металик емблема -->
+                <div class="lg:col-span-5">
+                    <div class="relative cut-corner overflow-hidden chrome-card border-2 border-white/20 p-7 sm:p-8 red-glow flex flex-col items-center text-center">
+                        <div class="w-48 h-48 sm:w-56 sm:h-56 rounded-full p-1 bg-gradient-to-b from-white via-zinc-300 to-zinc-600 shadow-2xl shadow-crimson-600/45 mb-6">
+                            <div class="w-full h-full rounded-full p-1 bg-crimson-600 overflow-hidden relative flex items-center justify-center">
+                                <img src="784079561_122097026943455523_5151137277514828845_n.jpg"
+                                     onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                     alt="MCI Auto LTD Емблема"
+                                     class="w-full h-full object-cover rounded-full bg-voidblack relative z-10">
+                                <!-- Детайлна металик SVG емблема при липса на локален файл -->
+                                <svg class="hidden w-full h-full rounded-full bg-voidblack" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="heroChrome" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#FFFFFF"/>
+                                            <stop offset="48%" stop-color="#D1D5DB"/>
+                                            <stop offset="85%" stop-color="#7B828E"/>
+                                            <stop offset="100%" stop-color="#E5E7EB"/>
+                                        </linearGradient>
+                                        <linearGradient id="heroRed" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#FF3B5C"/>
+                                            <stop offset="52%" stop-color="#D90429"/>
+                                            <stop offset="100%" stop-color="#8D0801"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="300" height="300" fill="#050507"/>
+                                    <!-- Канадски флаг акцент -->
+                                    <path d="M35 80 Q150 12 265 80 L242 122 Q150 72 58 122 Z" fill="#8D0801" opacity="0.9"/>
+                                    <path d="M150 30 L159 54 L181 50 L169 70 L184 79 L158 82 L156 100 L144 100 L142 82 L116 79 L131 70 L119 50 L141 54 Z" fill="#D90429"/>
+                                    <!-- Спортен купе силует -->
+                                    <path d="M38 134 Q112 82 204 95 Q250 102 268 126 Q214 110 144 114 Q82 118 38 134 Z" fill="url(#heroChrome)"/>
+                                    <path d="M82 102 Q148 70 222 94" stroke="#D90429" stroke-width="4" fill="none"/>
+                                    <!-- MCI надпис -->
+                                    <text x="34" y="200" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="82" fill="url(#heroChrome)">M</text>
+                                    <text x="122" y="200" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="82" fill="url(#heroRed)">C</text>
+                                    <text x="198" y="200" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="82" fill="url(#heroChrome)">I</text>
+                                    <!-- AUTO LTD + лазерни линии -->
+                                    <line x1="34" y1="228" x2="68" y2="228" stroke="#D90429" stroke-width="3.5"/>
+                                    <text x="150" y="235" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="24" letter-spacing="5" fill="url(#heroChrome)">AUTO LTD</text>
+                                    <line x1="232" y1="228" x2="266" y2="228" stroke="#D90429" stroke-width="3.5"/>
+                                    <line x1="65" y1="252" x2="235" y2="252" stroke="url(#heroChrome)" stroke-width="1.5" opacity="0.7"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="bg-voidblack/95 border border-white/15 border-l-4 border-l-crimson-600 p-4 sm:p-5 text-left w-full">
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="font-display text-xs font-bold uppercase tracking-wider text-crimson-500">Директно без посредници</span>
+                                <span class="text-xs font-bold uppercase text-white bg-crimson-600/25 border border-crimson-600/50 px-2.5 py-0.5">С. Браниполе</span>
+                            </div>
+                            <p class="text-sm text-zinc-200 leading-relaxed">
+                                Оглед на място в базата ни до <strong>гр. Пловдив</strong> или индивидуална поръчка от Канада и САЩ с фиксиран бюджет и пълна техническа гаранция.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КАТАЛОГ „НАЛИЧНИ АВТОМОБИЛИ“ ==================== -->
+    <section id="inventory" class="py-20 bg-charcoal border-b border-white/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Заглавие и търсачка -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+                <div>
+                    <div class="flex items-center gap-2 text-crimson-500 font-display text-xs font-bold uppercase tracking-[0.22em]">
+                        <span class="w-6 h-0.5 bg-crimson-600"></span>
+                        <span>АКТУАЛЕН АВТОПАРК</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold italic uppercase metallic-text mt-2">
+                        Налични автомобили
+                    </h2>
+                    <p class="text-zinc-400 mt-2 max-w-2xl text-sm sm:text-base">
+                        Всеки автомобил е с доказан произход, проверено CARFAX досие и съдействие за Технотест и КАТ.
+                    </p>
+                </div>
+
+                <!-- Търсачка в реално време -->
+                <div class="relative w-full md:w-80">
+                    <i data-lucide="search" class="w-5 h-5 text-crimson-500 absolute left-4 top-1/2 -translate-y-1/2"></i>
+                    <input type="text" id="car-search" placeholder="Търси марка, модел, HEMI, RS3..." 
+                           class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg pl-12 pr-4 py-3.5 text-sm text-white placeholder-zinc-500 transition-colors">
+                </div>
+            </div>
+
+            <!-- Филтър бутони по категория -->
+            <div class="flex flex-wrap gap-2.5 mb-10" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-crimson-600 text-white border border-white/20 red-glow transition-all">
+                    Всички (6)
+                </button>
+                <button data-filter="sport" class="filter-btn px-5 py-2.5 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-armor text-zinc-300 hover:text-white border border-white/15 hover:border-crimson-600/60 transition-all">
+                    Спорт / Седан
+                </button>
+                <button data-filter="electric" class="filter-btn px-5 py-2.5 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-armor text-zinc-300 hover:text-white border border-white/15 hover:border-crimson-600/60 transition-all">
+                    Електрически (EV)
+                </button>
+                <button data-filter="pickup-suv" class="filter-btn px-5 py-2.5 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-armor text-zinc-300 hover:text-white border border-white/15 hover:border-crimson-600/60 transition-all">
+                    Пикапи / 4x4 SUV
+                </button>
+            </div>
+
+            <!-- Решетка с автомобили -->
+            <div id="cars-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Картите се генерират динамично от JS -->
+            </div>
+
+            <!-- Съобщение при липса на резултати -->
+            <div id="no-results" class="hidden text-center py-16 chrome-card rounded-xl">
+                <i data-lucide="search-x" class="w-12 h-12 text-crimson-500 mx-auto mb-3"></i>
+                <h3 class="font-display text-xl font-bold uppercase metallic-text">Няма намерени автомобили</h3>
+                <p class="text-sm text-zinc-400 mt-1 mb-5">Опитайте с друга ключова дума или изчистете филтрите.</p>
+                <button id="reset-filters-btn" class="px-6 py-3 cut-corner-sm bg-crimson-600 hover:bg-crimson-500 text-white font-display font-bold uppercase tracking-wider text-xs">
+                    Покажи всички автомобили
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ „ПРОЦЕС НА ВНОС В 4 СТЪПКИ“ ==================== -->
+    <section id="process" class="py-20 carbon-bg relative border-b border-white/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 text-crimson-500 font-display text-xs font-bold uppercase tracking-[0.22em]">
+                    <span class="w-6 h-0.5 bg-crimson-600"></span>
+                    <span>ГАРАНТИРАНА ПРОЗРАЧНОСТ</span>
+                    <span class="w-6 h-0.5 bg-crimson-600"></span>
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl font-bold italic uppercase metallic-text mt-2">
+                    Процес на внос в 4 стъпки
+                </h2>
+                <p class="text-zinc-400 mt-3 text-sm sm:text-base">
+                    От спечелването на търга в Северна Америка до поставянето на български регистрационни номера — без скрити такси и рискове.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Стъпка 1 -->
+                <div class="chrome-card border-t-2 border-t-crimson-600 cut-corner p-7 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 cut-corner-sm bg-crimson-600/20 border border-crimson-600/50 text-crimson-500 flex items-center justify-center group-hover:bg-crimson-600 group-hover:text-white transition-colors">
+                            <i data-lucide="shield-alert" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-display text-4xl font-bold italic metallic-text opacity-35 group-hover:opacity-90 transition-opacity">01</span>
+                    </div>
+                    <h3 class="font-display text-lg font-bold uppercase text-white mb-2.5">Подбор и CARFAX</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Търсене в <strong class="text-zinc-200">Copart, IAAI и Manheim</strong>. Детайлна проверка на <strong class="text-crimson-500">CARFAX</strong> историята, реални километри, предишни щети и собственици преди наддаване.
+                    </p>
+                </div>
+
+                <!-- Стъпка 2 -->
+                <div class="chrome-card border-t-2 border-t-crimson-600 cut-corner p-7 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 cut-corner-sm bg-crimson-600/20 border border-crimson-600/50 text-crimson-500 flex items-center justify-center group-hover:bg-crimson-600 group-hover:text-white transition-colors">
+                            <i data-lucide="ship" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-display text-4xl font-bold italic metallic-text opacity-35 group-hover:opacity-90 transition-opacity">02</span>
+                    </div>
+                    <h3 class="font-display text-lg font-bold uppercase text-white mb-2.5">Покупка и транспорт</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Директно плащане, застрахован сухопътен превоз до пристанище, контейнерно плаване до <strong class="text-zinc-200">Ротердам</strong> и автовоз директно до Пловдив.
+                    </p>
+                </div>
+
+                <!-- Стъпка 3 -->
+                <div class="chrome-card border-t-2 border-t-crimson-600 cut-corner p-7 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 cut-corner-sm bg-crimson-600/20 border border-crimson-600/50 text-crimson-500 flex items-center justify-center group-hover:bg-crimson-600 group-hover:text-white transition-colors">
+                            <i data-lucide="file-check-2" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-display text-4xl font-bold italic metallic-text opacity-35 group-hover:opacity-90 transition-opacity">03</span>
+                    </div>
+                    <h3 class="font-display text-lg font-bold uppercase text-white mb-2.5">Митница и Технотест</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Пълно митническо оформяне, плащане на мито и ДДС, европейска хомологация и преминаване на <strong class="text-crimson-500">Технотест</strong> без губене на вашето време.
+                    </p>
+                </div>
+
+                <!-- Стъпка 4 -->
+                <div class="chrome-card border-t-2 border-t-crimson-600 cut-corner p-7 transition-all duration-300 group hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="w-12 h-12 cut-corner-sm bg-crimson-600/20 border border-crimson-600/50 text-crimson-500 flex items-center justify-center group-hover:bg-crimson-600 group-hover:text-white transition-colors">
+                            <i data-lucide="key-round" class="w-6 h-6"></i>
+                        </div>
+                        <span class="font-display text-4xl font-bold italic metallic-text opacity-35 group-hover:opacity-90 transition-opacity">04</span>
+                    </div>
+                    <h3 class="font-display text-lg font-bold uppercase text-white mb-2.5">Готов за КАТ</h3>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        При нужда осигуряваме възстановяване с оригинални части, пълно обслужване и предаване на автомобила <strong class="text-zinc-200">напълно готов за регистрация в КАТ</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ИНТЕРАКТИВЕН КАЛКУЛАТОР ЗА ВНОС ==================== -->
+    <section id="calculator" class="py-20 bg-charcoal border-b border-white/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Лява част: Описание -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="flex items-center gap-2 text-crimson-500 font-display text-xs font-bold uppercase tracking-[0.22em]">
+                        <span class="w-6 h-0.5 bg-crimson-600"></span>
+                        <span>ПРЕЦИЗНА КАЛКУЛАЦИЯ</span>
+                    </div>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold italic uppercase metallic-text">
+                        Калкулатор за внос от САЩ и Канада
+                    </h2>
+                    <p class="text-zinc-300 leading-relaxed text-sm sm:text-base">
+                        Изчислете ориентировъчната крайна цена до България в <strong class="text-white">евро (€)</strong>. Поддържа изчисления в <strong class="text-crimson-500">USD ($)</strong> и <strong class="text-crimson-500">CAD (C$)</strong> с автоматично превалутиране и отчитане на митническите ставки.
+                    </p>
+
+                    <div class="chrome-card border-l-4 border-l-crimson-600 p-5 space-y-3">
+                        <h4 class="font-display text-sm font-bold uppercase tracking-wider text-white flex items-center gap-2">
+                            <i data-lucide="check-square" class="w-4 h-4 text-crimson-500"></i>
+                            <span>Включени пера в сметката:</span>
+                        </h4>
+                        <ul class="text-xs sm:text-sm text-zinc-300 space-y-2.5">
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-crimson-600"></span> Тръжна цена + аукционна такса на търга</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-crimson-600"></span> Вътрешен транспорт + морски фрахт + автовоз до БГ</li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-crimson-600"></span> Мито: <strong class="text-white">0% за Електромобили (EV)</strong> / <strong class="text-white">10% за ДВГ</strong></li>
+                            <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 bg-crimson-600"></span> ДДС (20%), митнически такси, Технотест и комисиона</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Дясна част: Интерактивен формуляр и разбивка -->
+                <div class="lg:col-span-7 chrome-card border-t-2 border-t-crimson-600 cut-corner p-6 sm:p-8">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-6">
+                        <!-- Валута на търга -->
+                        <div>
+                            <label for="calc-currency" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">
+                                Пазар / Валута на търга
+                            </label>
+                            <select id="calc-currency" class="w-full bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm font-semibold text-white">
+                                <option value="USD">САЩ — Щатски долар (USD $)</option>
+                                <option value="CAD">Канада — Канадски долар (CAD C$)</option>
+                            </select>
+                        </div>
+
+                        <!-- Тръжна цена -->
+                        <div>
+                            <label for="calc-bid" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">
+                                Тръжна цена (<span id="currency-label" class="text-crimson-500">USD</span>)
+                            </label>
+                            <input type="number" id="calc-bid" value="16000" min="500" step="500"
+                                   class="w-full bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm font-bold text-white">
+                        </div>
+
+                        <!-- Тип превозно средство -->
+                        <div>
+                            <label for="calc-type" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">
+                                Тип превозно средство
+                            </label>
+                            <select id="calc-type" class="w-full bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm font-semibold text-white">
+                                <option value="sedan">Спортен / Лек автомобил (ДВГ — 10% мито)</option>
+                                <option value="suv">SUV / Кросоувър (ДВГ — 10% мито)</option>
+                                <option value="pickup">Пикап 4x4 (Ram 1500, F-150 — 10% мито)</option>
+                                <option value="electric">Електромобил (EV — 0% мито)</option>
+                            </select>
+                        </div>
+
+                        <!-- Локация -->
+                        <div>
+                            <label for="calc-coast" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">
+                                Регион на отплаване
+                            </label>
+                            <select id="calc-coast" class="w-full bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm font-semibold text-white">
+                                <option value="east">Източно крайбрежие / Онтарио, Канада</option>
+                                <option value="central">Централна част / Тексас / Албърта</option>
+                                <option value="west">Западно крайбрежие (Калифорния / BC)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Разбивка на разходите -->
+                    <div class="bg-charcoal border border-white/10 p-5 space-y-3 rounded-lg">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-400">Тръжна цена + аукционна такса (в €):</span>
+                            <span id="res-auction" class="font-bold text-white">15 990 €</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-400">Сухопътен + морски транспорт + автовоз до БГ:</span>
+                            <span id="res-transport" class="font-bold text-white">2 450 €</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-400">Мито (<span id="res-duty-rate" class="text-crimson-500 font-bold">10%</span>):</span>
+                            <span id="res-duty" class="font-bold text-white">1 844 €</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-400">ДДС (20%):</span>
+                            <span id="res-vat" class="font-bold text-white">4 057 €</span>
+                        </div>
+                        <div class="flex justify-between text-sm">
+                            <span class="text-gray-400">Технотест, митнически такси и комисиона:</span>
+                            <span id="res-fees" class="font-bold text-white">1 450 €</span>
+                        </div>
+
+                        <div class="border-t border-crimson-600/40 pt-4 mt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-gray-400 block">Ориентировъчна крайна цена до БГ</span>
+                                <span class="text-xs text-crimson-500 font-semibold">Включени мито, ДДС и Технотест</span>
+                            </div>
+                            <div class="font-display text-3xl sm:text-4xl font-bold text-crimson-500" id="res-total">25 791 €</div>
+                        </div>
+                    </div>
+
+                    <!-- Предупредителна бележка и бутон -->
+                    <div class="mt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                        <p class="text-xs text-zinc-400 leading-relaxed max-w-md">
+                            * Сумите са ориентировъчни според текущия валутен курс и транспортни тарифи. Изпратете параметрите за точна оферта от MCI Auto LTD.
+                        </p>
+                        <button id="send-calc-inquiry" class="shrink-0 w-full sm:w-auto px-6 py-3.5 cut-corner-sm bg-gradient-to-b from-crimson-500 via-crimson-600 to-crimson-800 hover:brightness-110 text-white font-display font-bold uppercase tracking-wider text-xs transition-all flex items-center justify-center gap-2 border border-white/25 red-glow">
+                            <span>Заяви точна оферта</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== СЕКЦИЯ „ЗА НАС И КОНТАКТИ“ ==================== -->
+    <section id="contact" class="py-20 carbon-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- Лява колона: Информация за MCI Auto LTD -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <div class="flex items-center gap-2 text-crimson-500 font-display text-xs font-bold uppercase tracking-[0.22em]">
+                            <span class="w-6 h-0.5 bg-crimson-600"></span>
+                            <span>ДИРЕКТЕН КОНТАКТ</span>
+                        </div>
+                        <h2 class="font-display text-3xl sm:text-4xl font-bold italic uppercase metallic-text mt-2">
+                            MCI Auto LTD — Пловдив
+                        </h2>
+                        <p class="text-zinc-400 mt-3 leading-relaxed text-sm sm:text-base">
+                            Заповядайте в нашата база в <strong class="text-white">с. Браниполе / гр. Пловдив</strong>, за да видите наличните автомобили на живо, или се свържете с нас за индивидуален внос от САЩ и Канада.
+                        </p>
+                    </div>
+
+                    <!-- Контактни карти -->
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 chrome-card p-4 rounded-lg transition-colors">
+                            <div class="w-11 h-11 cut-corner-sm bg-crimson-600/20 border border-crimson-600/40 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display text-sm font-bold uppercase text-white">Адрес и автобаза</h4>
+                                <p class="text-sm text-zinc-200 mt-0.5 font-medium">гр. Пловдив / с. Браниполе, България</p>
+                                <p class="text-xs text-zinc-400 mt-1">Бърз достъп от Околовръстен път Пловдив</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 chrome-card p-4 rounded-lg transition-colors">
+                            <div class="w-11 h-11 cut-corner-sm bg-crimson-600/20 border border-crimson-600/40 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="phone-call" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display text-sm font-bold uppercase text-white">Телефон за връзка</h4>
+                                <a href="tel:0878733133" class="font-display text-lg font-bold text-crimson-500 hover:text-crimson-400 mt-0.5 inline-block">
+                                    0878 733 133
+                                </a>
+                                <p class="text-xs text-zinc-400 mt-0.5">Директни обаждания &bull; Viber &bull; WhatsApp</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 chrome-card p-4 rounded-lg transition-colors">
+                            <div class="w-11 h-11 cut-corner-sm bg-crimson-600/20 border border-crimson-600/40 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display text-sm font-bold uppercase text-white">Имейл за запитвания</h4>
+                                <a href="mailto:i_atanasov@plovdiv.bg" class="text-sm font-semibold text-zinc-200 hover:text-crimson-500 transition-colors mt-0.5 inline-block">
+                                    i_atanasov@plovdiv.bg
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 chrome-card p-4 rounded-lg transition-colors">
+                            <div class="w-11 h-11 cut-corner-sm bg-crimson-600/20 border border-crimson-600/40 text-crimson-500 flex items-center justify-center shrink-0">
+                                <i data-lucide="clock" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display text-sm font-bold uppercase text-white">Работно време</h4>
+                                <p class="text-sm text-zinc-300 mt-0.5">Понеделник – Петък: 09:00 – 18:00 ч.</p>
+                                <p class="text-sm text-zinc-300">Събота: 10:00 – 15:00 ч. (с уговорка)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дясна колона: Интерактивна контактна форма -->
+                <div class="lg:col-span-7">
+                    <div class="chrome-card border-t-2 border-t-crimson-600 cut-corner p-6 sm:p-9">
+                        <h3 class="font-display text-2xl font-bold italic uppercase metallic-text mb-2">Изпратете запитване</h3>
+                        <p class="text-sm text-zinc-400 mb-6">
+                            Попълнете формата за оглед на наличен автомобил или индивидуална оферта за внос от САЩ / Канада.
+                        </p>
+
+                        <form id="contact-form" class="space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="lead-name" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Вашето име *</label>
+                                    <input type="text" id="lead-name" required placeholder="Иван Петров"
+                                           class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm text-white placeholder-gray-600">
+                                </div>
+                                <div>
+                                    <label for="lead-phone" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Телефон за връзка *</label>
+                                    <input type="tel" id="lead-phone" required placeholder="0888 123 456"
+                                           class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm text-white placeholder-gray-600">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="lead-email" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Имейл адрес</label>
+                                    <input type="email" id="lead-email" placeholder="name@example.com"
+                                           class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm text-white placeholder-gray-600">
+                                </div>
+                                <div>
+                                    <label for="lead-subject" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Изберете автомобил / услуга</label>
+                                    <select id="lead-subject" class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm text-white">
+                                        <option value="Индивидуална поръчка от САЩ / Канада">Индивидуална поръчка от САЩ / Канада</option>
+                                        <option value="2023 Audi RS3 2.5 TFSI Quattro">2023 Audi RS3 2.5 TFSI Quattro</option>
+                                        <option value="2023 Mercedes-Benz EQE 500 4MATIC SUV">2023 Mercedes-Benz EQE 500 4MATIC SUV</option>
+                                        <option value="2018 Ram 1500 Laramie Longhorn 5.7 HEMI">2018 Ram 1500 Laramie Longhorn 5.7 HEMI</option>
+                                        <option value="2024 Hyundai IONIQ 6 AWD">2024 Hyundai IONIQ 6 AWD</option>
+                                        <option value="2022 Mazda 3 2.5 Turbo AWD">2022 Mazda 3 2.5 Turbo AWD</option>
+                                        <option value="2025 Kia K4 GT-Line Turbo">2025 Kia K4 GT-Line Turbo</option>
+                                        <option value="Оглед на място в Пловдив / с. Браниполе">Оглед на място в Пловдив / с. Браниполе</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="lead-message" class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Съобщение / Желани параметри *</label>
+                                <textarea id="lead-message" rows="4" required placeholder="Опишете желания модел, година, двигател, бюджет или въпроси относно наличен автомобил..."
+                                          class="w-full bg-voidblack border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3.5 text-sm text-white placeholder-gray-600"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-gradient-to-b from-crimson-500 via-crimson-600 to-crimson-800 hover:brightness-110 text-white font-display font-bold uppercase tracking-wider text-base py-4 cut-corner-sm border border-white/25 red-glow transition-all flex items-center justify-center gap-2.5">
+                                <i data-lucide="send" class="w-5 h-5"></i>
+                                <span>Изпрати запитването</span>
+                            </button>
+                        </form>
+
+                        <!-- Съобщение за успешно изпращане -->
+                        <div id="form-success" class="hidden mt-6 p-5 bg-voidblack border-l-4 border-crimson-600 text-gray-200">
+                            <div class="flex items-start gap-3">
+                                <i data-lucide="check-circle-2" class="w-6 h-6 text-crimson-500 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <h4 class="font-display font-bold uppercase text-white">Запитването е изпратено успешно!</h4>
+                                    <p class="text-sm text-gray-300 mt-1">
+                                        Благодарим ви! Екипът на <strong class="text-white">MCI Auto LTD</strong> ще се свърже с вас на посочения телефон възможно най-скоро.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-voidblack border-t border-white/15 pt-14 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-white/10">
+                <!-- Колона 1 -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-12 h-12 rounded-full p-[2px] bg-gradient-to-b from-white via-zinc-400 to-zinc-600 shrink-0 shadow-md shadow-crimson-600/35">
+                            <div class="w-full h-full rounded-full p-[1.5px] bg-crimson-600 overflow-hidden relative flex items-center justify-center">
+                                <img src="784079561_122097026943455523_5151137277514828845_n.jpg"
+                                     onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                                     alt="MCI Auto LTD Лого"
+                                     class="w-full h-full object-cover rounded-full bg-voidblack relative z-10">
+                                <svg class="hidden w-full h-full rounded-full bg-voidblack" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="200" height="200" fill="#050507"/>
+                                    <path d="M35 55 Q100 12 165 55 L150 80 Q100 50 50 80 Z" fill="#8D0801"/>
+                                    <text x="26" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="52" fill="#E5E7EB">M</text>
+                                    <text x="82" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="52" fill="#D90429">C</text>
+                                    <text x="132" y="132" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="52" fill="#E5E7EB">I</text>
+                                    <text x="100" y="156" text-anchor="middle" font-family="Chakra Petch, sans-serif" font-weight="700" font-style="italic" font-size="15" letter-spacing="3" fill="#D1D5DB">AUTO LTD</text>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display text-xl font-bold italic uppercase leading-none">
+                                <span class="metallic-text">M</span><span class="metallic-crimson">C</span><span class="metallic-text">I</span>
+                            </span>
+                            <div class="flex items-center gap-1.5 mt-1">
+                                <span class="w-3 h-[2px] bg-crimson-600"></span>
+                                <span class="text-[10px] font-display font-bold italic uppercase tracking-[0.24em] metallic-text">AUTO LTD</span>
+                                <span class="w-3 h-[2px] bg-crimson-600"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-sm text-zinc-400 leading-relaxed">
+                        Директен внос на подбрани автомобили от САЩ и Канада. Пълна CARFAX проверка, морски транспорт, митница, Технотест и регистрация в КАТ.
+                    </p>
+                </div>
+
+                <!-- Колона 2 -->
+                <div>
+                    <h4 class="font-display text-sm font-bold uppercase tracking-wider text-white mb-4">Навигация</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-crimson-500 transition-colors">Начало</a></li>
+                        <li><a href="#inventory" class="hover:text-crimson-500 transition-colors">Налични автомобили</a></li>
+                        <li><a href="#calculator" class="hover:text-crimson-500 transition-colors">Калкулатор за внос</a></li>
+                        <li><a href="#process" class="hover:text-crimson-500 transition-colors">Процес в 4 стъпки</a></li>
+                        <li><a href="#contact" class="hover:text-crimson-500 transition-colors">Контакти</a></li>
+                    </ul>
+                </div>
+
+                <!-- Колона 3 -->
+                <div>
+                    <h4 class="font-display text-sm font-bold uppercase tracking-wider text-white mb-4">Контакти</h4>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-4 h-4 text-crimson-500"></i>
+                            <span>гр. Пловдив / с. Браниполе</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="phone" class="w-4 h-4 text-crimson-500"></i>
+                            <a href="tel:0878733133" class="hover:text-white font-semibold">0878 733 133</a>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i data-lucide="mail" class="w-4 h-4 text-crimson-500"></i>
+                            <a href="mailto:i_atanasov@plovdiv.bg" class="hover:text-white">i_atanasov@plovdiv.bg</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+                <p>&copy; 2026 MCI Auto LTD. Всички права запазени.</p>
+                <p>Директен внос от САЩ и Канада &bull; Пловдив / с. Браниполе</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЕН ПРОЗОРЕЦ ЗА ТЕХНИЧЕСКИ ДЕТАЙЛИ ==================== -->
+    <div id="car-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md overflow-y-auto">
+        <div class="relative w-full max-w-3xl bg-charcoal border-2 border-crimson-600/60 cut-corner shadow-2xl overflow-hidden my-8">
+            <!-- Бутон за затваряне -->
+            <button id="close-modal-btn" aria-label="Затвори" class="absolute top-4 right-4 z-20 w-10 h-10 cut-corner-sm bg-voidblack/90 hover:bg-crimson-600 text-white flex items-center justify-center transition-colors border border-white/15">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- Изображение -->
+            <div class="relative h-64 sm:h-80 w-full bg-voidblack">
+                <img id="modal-image" src="" alt="" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-charcoal via-transparent to-transparent"></div>
+                <div class="absolute bottom-4 left-6 flex flex-wrap items-center gap-2">
+                    <span id="modal-status" class="px-3.5 py-1 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider"></span>
+                    <span id="modal-origin" class="px-3.5 py-1 cut-corner-sm text-xs font-bold bg-voidblack/90 text-gray-200 border border-white/15"></span>
+                </div>
+            </div>
+
+            <!-- Съдържание -->
+            <div class="p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-5">
+                    <div>
+                        <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold italic uppercase text-white"></h3>
+                        <p id="modal-subtitle" class="text-sm text-gray-400 mt-1"></p>
+                    </div>
+                    <div class="text-left sm:text-right">
+                        <span class="text-xs uppercase tracking-wider text-gray-400 block">Цена с ДДС</span>
+                        <span id="modal-price" class="font-display text-3xl font-bold text-crimson-500"></span>
+                    </div>
+                </div>
+
+                <!-- Технически характеристики -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="modal-specs">
+                    <!-- Зареждат се от JS -->
+                </div>
+
+                <!-- Описание и екстри -->
+                <div>
+                    <h4 class="font-display text-xs font-bold uppercase tracking-widest text-crimson-500 mb-2">Оборудване и техническо състояние</h4>
+                    <p id="modal-description" class="text-sm text-gray-300 leading-relaxed mb-4"></p>
+                    <div id="modal-features" class="flex flex-wrap gap-2">
+                        <!-- Тагове с екстри -->
+                    </div>
+                </div>
+
+                <!-- Директно запитване за конкретния автомобил -->
+                <div class="bg-voidblack border-l-4 border-crimson-600 p-5">
+                    <h4 class="font-display text-sm font-bold uppercase text-white mb-3">Директно запитване за този автомобил</h4>
+                    <form id="modal-inquiry-form" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <input type="text" id="modal-lead-name" required placeholder="Вашето име *" 
+                               class="bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3 text-sm text-white">
+                        <input type="tel" id="modal-lead-phone" required placeholder="Телефон *" 
+                               class="bg-armor border border-white/15 focus:border-crimson-600 focus:outline-none rounded-lg px-4 py-3 text-sm text-white">
+                        <button type="submit" class="bg-crimson-600 hover:bg-crimson-500 text-white font-display font-bold uppercase tracking-wider text-xs py-3 px-5 cut-corner-sm transition-colors">
+                            Изпрати запитване
+                        </button>
+                    </form>
+                    <div id="modal-success-msg" class="hidden mt-3 text-xs font-bold text-crimson-400 flex items-center gap-2">
+                        <i data-lucide="check-circle" class="w-4 h-4"></i>
+                        <span>Запитването ви е прието! Ще се свържем с вас на посочения телефон.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ЛОГИКА ==================== -->
+    <script>
+        // Портфолио на MCI Auto LTD с исканите модели
+        const carsData = [
+            {
+                id: 'audi-rs3',
+                title: '2023 Audi RS3 2.5 TFSI Quattro',
+                subtitle: '401 к.с. • 5-цилиндров турбо • RS Torque Splitter',
+                category: 'sport',
+                categoryLabel: 'Спорт / RS',
+                year: 2023,
+                powertrain: '2.5 TFSI 5-Cyl Turbo (401 к.с.)',
+                mileage: '19 400 км',
+                transmission: '7-степенна S-Tronic автоматична',
+                origin: 'САЩ (Флорида)',
+                price: 58900,
+                status: 'Наличен в Пловдив',
+                statusType: 'available',
+                image: 'https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=900&q=85',
+                description: 'Легендарният 5-цилиндров 2.5 TFSI двигател с 401 к.с. и система RS Torque Splitter за максимално сцепление и дрифт режим. Оборудван с RS спортна изпускателна система, карбонови акценти и Bang & Olufsen 3D звук.',
+                features: ['401 к.с. / 500 Nm', 'RS Torque Splitter', 'RS Sport Exhaust', 'Virtual Cockpit RS', 'Bang & Olufsen 3D', 'Matrix LED фарове', 'CARFAX проверен']
+            },
+            {
+                id: 'eqe-500-suv',
+                title: '2023 Mercedes-Benz EQE 500 4MATIC SUV',
+                subtitle: '408 к.с. • Двоен електромотор • AIRMATIC въздушно окачване',
+                category: 'electric',
+                categoryLabel: 'Електрически (EV)',
+                year: 2023,
+                powertrain: '90.6 kWh Dual Motor AWD (408 к.с.)',
+                mileage: '22 100 км',
+                transmission: 'Автоматична (1-степенна 4MATIC)',
+                origin: 'Канада (Онтарио)',
+                price: 54500,
+                status: 'Наличен в Пловдив',
+                statusType: 'available',
+                image: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85',
+                description: 'Луксозен изцяло електрически SUV с двойно задвижване 4MATIC, завиващ заден мост (10 градуса) и адаптивно въздушно окачване AIRMATIC. Канадска спецификация с термопомпа и 0% мито при внос.',
+                features: ['408 к.с. / 858 Nm', 'Батерия 90.6 kWh', 'AIRMATIC окачване', 'Завиващ заден мост', 'Burmester 3D Sound', 'DIGITAL LIGHT фарове', 'Термопомпа']
+            },
+            {
+                id: 'ram-1500',
+                title: '2018 Ram 1500 Laramie Longhorn 5.7 HEMI',
+                subtitle: '5.7L HEMI V8 • 4x4 • Въздушно окачване • Салон Longhorn',
+                category: 'pickup-suv',
+                categoryLabel: 'Пикап / V8 4x4',
+                year: 2018,
+                powertrain: '5.7L HEMI V8 Бензин (395 к.с.)',
+                mileage: '112 500 км',
+                transmission: '8-степенна автоматична ZF',
+                origin: 'САЩ (Тексас)',
+                price: 36500,
+                status: 'Наличен в Пловдив',
+                statusType: 'available',
+                image: 'https://images.unsplash.com/photo-1605893477799-b99e3b8b93fe?auto=format&fit=crop&w=900&q=85',
+                description: 'Емблематичен американски пикап в най-високото изпълнение Laramie Longhorn. Мощен 5.7 HEMI V8 агрегат, 4-точково въздушно окачване и луксозен кожен интериор с дървени и метални детайли.',
+                features: ['5.7L HEMI V8', 'Въздушно окачване', 'Кожа Laramie Longhorn', '4x4 с бързи/бавни', 'Alpine Premium Audio', 'Теглич + капак на легена', 'Минат Технотест']
+            },
+            {
+                id: 'ioniq-6',
+                title: '2024 Hyundai IONIQ 6 AWD Long Range',
+                subtitle: '325 к.с. • 800V ултрабързо зареждане • Канадска версия',
+                category: 'electric',
+                categoryLabel: 'Електрически (EV)',
+                year: 2024,
+                powertrain: '77.4 kWh Dual Motor AWD (325 к.с.)',
+                mileage: '14 800 км',
+                transmission: 'Автоматична (1-степенна)',
+                origin: 'Канада (Квебек)',
+                price: 33900,
+                status: 'Наличен в Пловдив',
+                statusType: 'available',
+                image: 'https://images.unsplash.com/photo-1695626243652-415d0377d5c3?auto=format&fit=crop&w=900&q=85',
+                description: 'Аеродинамичен електрически фастбек с 800-волтова архитектура (зареждане 10-80% за 18 минути). Канадска спецификация с фабрична термопомпа, подгрев на всички седалки и Bose аудио система.',
+                features: ['325 к.с. / 605 Nm', 'Батерия 77.4 kWh', 'Термопомпа', 'Bose Premium Audio', '360° камери', 'Подгрев и обдухване', 'Готов за КАТ']
+            },
+            {
+                id: 'mazda-3',
+                title: '2022 Mazda 3 2.5 Turbo AWD',
+                subtitle: '250 к.с. • i-Activ AWD • Спортен хечбек',
+                category: 'sport',
+                categoryLabel: 'Спорт / Хечбек',
+                year: 2022,
+                powertrain: '2.5L Skyactiv-G Turbo (250 к.с.)',
+                mileage: '38 600 км',
+                transmission: '6-степенна Skyactiv-Drive автоматична',
+                origin: 'Канада (Британска Колумбия)',
+                price: 22900,
+                status: 'Наличен в Пловдив',
+                statusType: 'available',
+                image: 'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=900&q=85',
+                description: 'Рядка за Европа версия с 2.5-литров турбо двигател (250 к.с.) и интелигентно 4x4 задвижване i-Activ AWD. Червен кожен салон, Head-Up дисплей и аудио система Bose с 12 високоговорителя.',
+                features: ['2.5 Turbo 250 к.с.', 'i-Activ AWD 4x4', 'Червен кожен салон', 'Bose 12-speaker Audio', 'Head-Up Display', 'Подгрев волан и седалки', 'CARFAX история']
+            },
+            {
+                id: 'kia-k4',
+                title: '2025 Kia K4 GT-Line Turbo',
+                subtitle: '1.6 T-GDI 190 к.с. • 8-степенен автоматик • Модел 2025',
+                category: 'sport',
+                categoryLabel: 'Спорт / Седан',
+                year: 2025,
+                powertrain: '1.6L T-GDI Turbo Бензин (190 к.с.)',
+                mileage: '8 900 км',
+                transmission: '8-степенна автоматична',
+                origin: 'САЩ (Джорджия)',
+                price: 24800,
+                status: 'На път',
+                statusType: 'transit',
+                image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85',
+                description: 'Най-новият фастбек седан на Kia в агресивно изпълнение GT-Line Turbo с 1.6 турбо двигател и класически 8-степенен автоматик. Очаквано пристигане в базата ни в с. Браниполе.',
+                features: ['1.6 T-GDI 190 к.с.', 'GT-Line спортен пакет', 'Панорамен двоен дисплей', 'Harman Kardon аудио', 'Адаптивен круиз контрол', 'Безключов достъп', 'Минимален пробег']
+            }
+        ];
+
+        // Инициализация на иконите и съдържанието
+        document.addEventListener('DOMContentLoaded', () => {
+            lucide.createIcons();
+            renderCars('all', '');
+            updateCalculator();
+        });
+
+        // Мобилно меню
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Форматиране на валута в евро
+        function formatEuro(amount) {
+            return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' €';
+        }
+
+        // Рендиране на автомобилите
+        let currentFilter = 'all';
+        let currentSearch = '';
+
+        function renderCars(filter, searchQuery) {
+            const grid = document.getElementById('cars-grid');
+            const noResults = document.getElementById('no-results');
+            grid.innerHTML = '';
+
+            const query = searchQuery.toLowerCase().trim();
+            const filtered = carsData.filter(car => {
+                const matchesCategory = filter === 'all' || car.category === filter;
+                const matchesSearch = !query || 
+                    car.title.toLowerCase().includes(query) ||
+                    car.subtitle.toLowerCase().includes(query) ||
+                    car.powertrain.toLowerCase().includes(query) ||
+                    car.origin.toLowerCase().includes(query);
+                return matchesCategory && matchesSearch;
+            });
+
+            if (filtered.length === 0) {
+                noResults.classList.remove('hidden');
+                return;
+            } else {
+                noResults.classList.add('hidden');
+            }
+
+            filtered.forEach(car => {
+                const statusBadgeClass = car.statusType === 'available'
+                    ? 'bg-crimson-600 text-white'
+                    : 'bg-armor text-crimson-400 border border-crimson-600/60';
+
+                const card = document.createElement('div');
+                card.className = 'chrome-card border-t-2 border-t-crimson-600 cut-corner overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 group';
+                card.innerHTML = `
+                    <div>
+                        <div class="relative h-56 overflow-hidden bg-armor">
+                            <img src="${car.image}" 
+                                 onerror="this.onerror=null;this.src='https://placehold.co/800x500/111115/E11D48?text=${encodeURIComponent(car.title)}';"
+                                 alt="${car.title}" 
+                                 class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 contrast-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-voidblack via-transparent to-transparent"></div>
+                            
+                            <!-- Статус бадж -->
+                            <div class="absolute top-3.5 left-3.5">
+                                <span class="px-3 py-1 cut-corner-sm font-display text-xs font-bold uppercase tracking-wider shadow-md ${statusBadgeClass}">
+                                    ${car.status}
+                                </span>
+                            </div>
+
+                            <!-- Категория бадж -->
+                            <div class="absolute top-3.5 right-3.5">
+                                <span class="px-2.5 py-1 rounded text-[11px] font-bold uppercase tracking-wider bg-voidblack/85 backdrop-blur-md text-gray-200 border border-white/15">
+                                    ${car.categoryLabel}
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="p-6">
+                            <h3 class="font-display text-xl font-bold italic uppercase text-white group-hover:text-crimson-500 transition-colors line-clamp-1">
+                                ${car.title}
+                            </h3>
+                            <p class="text-xs text-gray-400 mt-1 line-clamp-1">${car.subtitle}</p>
+
+                            <!-- Основни характеристики -->
+                            <div class="grid grid-cols-2 gap-2.5 mt-4 pt-4 border-t border-white/10 text-xs">
+                                <div class="flex items-center gap-2 text-gray-300">
+                                    <i data-lucide="calendar" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                                    <span>Година: <strong class="text-white">${car.year}</strong></span>
+                                </div>
+                                <div class="flex items-center gap-2 text-gray-300">
+                                    <i data-lucide="gauge" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                                    <span>Пробег: <strong class="text-white">${car.mileage}</strong></span>
+                                </div>
+                                <div class="col-span-2 flex items-center gap-2 text-gray-300">
+                                    <i data-lucide="flame" class="w-4 h-4 text-crimson-500 shrink-0"></i>
+                                    <span class="truncate font-medium">${car.powertrain}</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Цена и бутон -->
+                    <div class="px-6 pb-6 pt-2 flex items-center justify-between gap-3">
+                        <div>
+                            <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-400 block">Цена с ДДС</span>
+                            <span class="font-display text-2xl font-bold metallic-text">${formatEuro(car.price)}</span>
+                        </div>
+                        <button onclick="openCarModal('${car.id}')" class="px-4 py-3 cut-corner-sm bg-gradient-to-b from-zinc-800 to-voidblack hover:from-crimson-500 hover:to-crimson-700 text-white border border-white/20 hover:border-white/40 font-display font-bold uppercase tracking-wider text-xs transition-all flex items-center gap-1.5">
+                            <span>Детайли</span>
+                            <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+
+            lucide.createIcons();
+        }
+
+        // Събития за филтрите
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => {
+                    b.classList.remove('active', 'bg-crimson-600', 'text-white', 'red-glow');
+                    b.classList.add('bg-armor', 'text-gray-300');
+                });
+                btn.classList.add('active', 'bg-crimson-600', 'text-white', 'red-glow');
+                btn.classList.remove('bg-armor', 'text-gray-300');
+
+                currentFilter = btn.getAttribute('data-filter');
+                renderCars(currentFilter, currentSearch);
+            });
+        });
+
+        // Събитие за търсачката
+        const searchInput = document.getElementById('car-search');
+        searchInput.addEventListener('input', (e) => {
+            currentSearch = e.target.value;
+            renderCars(currentFilter, currentSearch);
+        });
+
+        // Нулиране на филтрите
+        document.getElementById('reset-filters-btn').addEventListener('click', () => {
+            currentFilter = 'all';
+            currentSearch = '';
+            searchInput.value = '';
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('active', 'bg-crimson-600', 'text-white', 'red-glow');
+                b.classList.add('bg-armor', 'text-gray-300');
+            });
+            const allBtn = document.querySelector('[data-filter="all"]');
+            allBtn.classList.add('active', 'bg-crimson-600', 'text-white', 'red-glow');
+            allBtn.classList.remove('bg-armor', 'text-gray-300');
+            renderCars('all', '');
+        });
+
+        // ==================== МОДАЛЕН ПРОЗОРЕЦ ЛОГИКА ====================
+        const carModal = document.getElementById('car-modal');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+
+        function openCarModal(carId) {
+            const car = carsData.find(c => c.id === carId);
+            if (!car) return;
+
+            document.getElementById('modal-image').src = car.image;
+            document.getElementById('modal-image').alt = car.title;
+            document.getElementById('modal-title').textContent = car.title;
+            document.getElementById('modal-subtitle').textContent = car.subtitle;
+            document.getElementById('modal-price').textContent = formatEuro(car.price);
+            document.getElementById('modal-origin').textContent = 'Произход: ' + car.origin;
+            document.getElementById('modal-description').textContent = car.description;
+
+            const statusEl = document.getElementById('modal-status');
+            statusEl.textContent = car.status;
+            statusEl.className = car.statusType === 'available'
+                ? 'px-3.5 py-1 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-crimson-600 text-white'
+                : 'px-3.5 py-1 cut-corner-sm text-xs font-display font-bold uppercase tracking-wider bg-armor text-crimson-400 border border-crimson-600';
+
+            // Спецификации
+            const specsContainer = document.getElementById('modal-specs');
+            specsContainer.innerHTML = `
+                <div class="bg-voidblack p-3 rounded border border-white/10">
+                    <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Година</span>
+                    <span class="text-sm font-bold text-white">${car.year} г.</span>
+                </div>
+                <div class="bg-voidblack p-3 rounded border border-white/10">
+                    <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Пробег</span>
+                    <span class="text-sm font-bold text-white">${car.mileage}</span>
+                </div>
+                <div class="bg-voidblack p-3 rounded border border-white/10">
+                    <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Задвижване</span>
+                    <span class="text-xs font-bold text-white">${car.powertrain}</span>
+                </div>
+                <div class="bg-voidblack p-3 rounded border border-white/10">
+                    <span class="text-[10px] uppercase tracking-wider text-gray-400 block">Трансмисия</span>
+                    <span class="text-xs font-bold text-white">${car.transmission}</span>
+                </div>
+            `;
+
+            // Екстри
+            const featuresContainer = document.getElementById('modal-features');
+            featuresContainer.innerHTML = car.features.map(f => `
+                <span class="px-3 py-1.5 bg-voidblack border border-crimson-600/30 text-xs text-gray-200 flex items-center gap-1.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5 text-crimson-500"></i>
+                    ${f}
+                </span>
+            `).join('');
+
+            // Нулиране на модалната форма
+            document.getElementById('modal-inquiry-form').reset();
+            document.getElementById('modal-success-msg').classList.add('hidden');
+
+            carModal.classList.remove('hidden');
+            carModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            lucide.createIcons();
+        }
+
+        function closeCarModal() {
+            carModal.classList.add('hidden');
+            carModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        closeModalBtn.addEventListener('click', closeCarModal);
+        carModal.addEventListener('click', (e) => {
+            if (e.target === carModal) closeCarModal();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !carModal.classList.contains('hidden')) closeCarModal();
+        });
+
+        // Изпращане на форма от модала
+        document.getElementById('modal-inquiry-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('modal-success-msg').classList.remove('hidden');
+            e.target.reset();
+        });
+
+        // ==================== КАЛКУЛАТОР ЗА ВНОС ЛОГИКА ====================
+        const calcCurrency = document.getElementById('calc-currency');
+        const calcBid = document.getElementById('calc-bid');
+        const calcType = document.getElementById('calc-type');
+        const calcCoast = document.getElementById('calc-coast');
+
+        function updateCalculator() {
+            const currency = calcCurrency.value;
+            document.getElementById('currency-label').textContent = currency;
+
+            const bidAmount = Math.max(0, parseFloat(calcBid.value) || 0);
+            const type = calcType.value;
+            const coast = calcCoast.value;
+
+            // Превалутиране в евро (€)
+            const rateToEur = currency === 'USD' ? 0.92 : 0.67;
+
+            // Аукционна такса (~8.5% + фиксирана такса)
+            const auctionFeeLocal = bidAmount * 0.085 + 350;
+            const auctionTotalEur = Math.round((bidAmount + auctionFeeLocal) * rateToEur);
+
+            // Сухопътен + морски транспорт + автовоз до БГ
+            let transportEur = 2450;
+            if (coast === 'central') transportEur += 350;
+            if (coast === 'west') transportEur += 750;
+            if (type === 'suv') transportEur += 250;
+            if (type === 'pickup') transportEur += 650;
+
+            // Мито: 0% за EV, 10% за ДВГ
+            const dutyRate = type === 'electric' ? 0 : 0.10;
+            const customsBase = auctionTotalEur + transportEur;
+            const dutyEur = Math.round(customsBase * dutyRate);
+
+            // ДДС 20%
+            const vatEur = Math.round((customsBase + dutyEur) * 0.20);
+
+            // Технотест, митнически такси и комисиона
+            const serviceFeesEur = 1450;
+
+            const grandTotalEur = auctionTotalEur + transportEur + dutyEur + vatEur + serviceFeesEur;
+
+            // Обновяване на DOM
+            document.getElementById('res-auction').textContent = formatEuro(auctionTotalEur);
+            document.getElementById('res-transport').textContent = formatEuro(transportEur);
+            document.getElementById('res-duty-rate').textContent = type === 'electric' ? '0% за EV' : '10% за ДВГ';
+            document.getElementById('res-duty').textContent = formatEuro(dutyEur);
+            document.getElementById('res-vat').textContent = formatEuro(vatEur);
+            document.getElementById('res-fees').textContent = formatEuro(serviceFeesEur);
+            document.getElementById('res-total').textContent = formatEuro(grandTotalEur);
+        }
+
+        [calcCurrency, calcBid, calcType, calcCoast].forEach(el => {
+            el.addEventListener('input', updateCalculator);
+            el.addEventListener('change', updateCalculator);
+        });
+
+        // Прехвърляне на данните от калкулатора към контактната форма
+        document.getElementById('send-calc-inquiry').addEventListener('click', () => {
+            const currency = calcCurrency.value;
+            const bid = calcBid.value;
+            const typeText = calcType.options[calcType.selectedIndex].text;
+            const total = document.getElementById('res-total').textContent;
+
+            const subjectSelect = document.getElementById('lead-subject');
+            subjectSelect.value = 'Индивидуална поръчка от САЩ / Канада';
+
+            const messageBox = document.getElementById('lead-message');
+            messageBox.value = `Здравейте, бих искал точна оферта за внос от MCI Auto LTD:\n• Тип автомобил: ${typeText}\n• Ориентировъчна тръжна цена: ${bid} ${currency}\n• Изчислена ориентировъчна крайна цена: ${total}`;
+
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            setTimeout(() => document.getElementById('lead-name').focus(), 600);
+        });
+
+        // ==================== ОСНОВНА КОНТАКТНА ФОРМА ====================
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const successBox = document.getElementById('form-success');
+            successBox.classList.remove('hidden');
+            e.target.reset();
+            setTimeout(() => {
+                successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }, 100);
+        });
+    </script>
+</body>
+</html>
