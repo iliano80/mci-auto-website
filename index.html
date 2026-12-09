@@ -92,7 +92,6 @@
       </a>
 
       <nav class="hidden items-center gap-7 text-sm font-semibold uppercase tracking-wider text-gray-300 md:flex">
-        <a href="#catalog" class="transition hover:text-red-500">Автомобили</a>
         <a href="#process" class="transition hover:text-red-500">Процес</a>
         <a href="#calculator" class="transition hover:text-red-500">Калкулатор</a>
         <a href="#contact" class="transition hover:text-red-500">Контакти</a>
@@ -143,8 +142,8 @@
           </p>
 
           <div class="mt-6 flex flex-wrap justify-center gap-4">
-            <a href="#catalog" class="btn-crimson rounded px-7 py-3 font-display text-sm font-bold uppercase tracking-wider text-white">Налични автомобили</a>
-            <a href="#calculator" class="rounded border border-white/25 bg-white/5 px-7 py-3 font-display text-sm font-bold uppercase tracking-wider text-gray-200 transition hover:border-red-500 hover:text-white">Калкулатор за внос</a>
+            <a href="#calculator" class="btn-crimson rounded px-7 py-3 font-display text-sm font-bold uppercase tracking-wider text-white">Калкулатор за внос</a>
+            <a href="#contact" class="rounded border border-white/25 bg-white/5 px-7 py-3 font-display text-sm font-bold uppercase tracking-wider text-gray-200 transition hover:border-red-500 hover:text-white">Направи запитване</a>
           </div>
 
           <!-- 4 Trust Pillars Bar -->
@@ -171,28 +170,8 @@
     </div>
   </section>
 
-  <!-- CATALOG SECTION -->
-  <section id="catalog" class="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-    <div class="mb-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-      <div>
-        <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Селекция с доказана CARFAX история</span>
-        <h2 class="mt-1 font-display text-3xl font-bold uppercase tracking-wide sm:text-4xl">
-          <span class="metallic-text">Налични и транзитни</span> <span class="crimson-text">автомобили</span>
-        </h2>
-      </div>
-      <div class="flex flex-wrap gap-2" id="filter-buttons">
-        <button data-filter="all" class="filter-btn btn-crimson rounded px-4 py-2 text-xs font-bold uppercase tracking-wider text-white">Всички</button>
-        <button data-filter="ev" class="filter-btn rounded border border-white/15 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-gray-300 hover:border-red-500">Електрически</button>
-        <button data-filter="sport" class="filter-btn rounded border border-white/15 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-gray-300 hover:border-red-500">Спорт / Бензин</button>
-        <button data-filter="suv" class="filter-btn rounded border border-white/15 bg-white/5 px-4 py-2 text-xs font-bold uppercase tracking-wider text-gray-300 hover:border-red-500">Пикапи / SUV</button>
-      </div>
-    </div>
-
-    <div id="cars-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
-  </section>
-
   <!-- PROCESS SECTION -->
-  <section id="process" class="border-y border-white/10 bg-[#08090c] py-16">
+  <section id="process" class="border-b border-white/10 bg-[#08090c] py-16">
     <div class="mx-auto max-w-7xl px-4 sm:px-6">
       <div class="mb-12 text-center">
         <span class="text-xs font-bold uppercase tracking-[0.25em] text-red-500">Пълна прозрачност от търга до КАТ</span>
@@ -292,7 +271,7 @@
           <span class="metallic-text">MCI</span> <span class="crimson-text">AUTO LTD</span>
         </h2>
         <p class="mt-4 text-sm leading-relaxed text-gray-400">
-          Търсите конкретен модел от Канада или САЩ или искате оглед на наличните ни автомобили в района на Пловдив? Обадете се директно или изпратете запитване.
+          Търсите конкретен модел от Канада или САЩ или искате консултация за внос и регистрация? Обадете се директно или изпратете запитване.
         </p>
 
         <div class="mt-8 space-y-4 text-sm">
@@ -321,7 +300,7 @@
       </div>
 
       <form id="inquiry-form" class="chrome-card space-y-4 rounded-2xl p-6 sm:p-8">
-        <h3 class="font-display text-xl font-bold uppercase text-white">Бързо запитване за автомобил</h3>
+        <h3 class="font-display text-xl font-bold uppercase text-white">Бързо запитване за внос</h3>
         <div>
           <label class="mb-1 block text-xs uppercase text-gray-400">Вашето име</label>
           <input type="text" required placeholder="Иван Иванов" class="w-full rounded-lg border border-white/15 bg-[#07070a] px-4 py-3 text-sm text-white focus:border-red-500 focus:outline-none" />
@@ -345,49 +324,6 @@
   </footer>
 
   <script>
-    const cars = [
-      { title: "2024 Hyundai IONIQ 6 Preferred", cat: "ev", status: "Наличен в Пловдив", specs: "77.4 kWh • 228 к.с. • RWD • Канадска спецификация", price: "€32 900" },
-      { title: "2023 Mercedes-Benz EQE 500 4MATIC SUV", cat: "ev", status: "Наличен в Пловдив", specs: "408 к.с. • 4MATIC • Въздушно окачване • AMG пакет", price: "€58 500" },
-      { title: "2018 Ram 1500 Laramie Longhorn 4x4", cat: "suv", status: "Наличен в Пловдив", specs: "5.7L HEMI V8 • 401 к.с. • Въздушно окачване • Кожа", price: "€31 500" },
-      { title: "2018 Audi RS3 2.5 TFSI Quattro", cat: "sport", status: "Наличен в Пловдив", specs: "400 к.с. • Quattro • S-Tronic • Virtual Cockpit", price: "€39 800" },
-      { title: "2025 Kia K4 GT-Line Turbo", cat: "sport", status: "На път към БГ", specs: "1.6 Turbo • 190 к.с. • Панорама • Harman Kardon", price: "€26 400" },
-      { title: "2024 Hyundai Kona Ultimate AWD", cat: "suv", status: "Наличен в Пловдив", specs: "1.6 T-GDi • 198 к.с. • 4x4 • Камери 360°", price: "€27 900" }
-    ];
-
-    const grid = document.getElementById("cars-grid");
-    function renderCars(filter = "all") {
-      const list = filter === "all" ? cars : cars.filter(c => c.cat === filter);
-      grid.innerHTML = list.map(car => `
-        <article class="chrome-card flex flex-col justify-between rounded-xl p-6">
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span class="rounded bg-red-600/20 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-red-400 border border-red-500/30">${car.status}</span>
-              <span class="text-xs text-gray-500 uppercase font-semibold">CARFAX OK</span>
-            </div>
-            <h3 class="mt-4 font-display text-xl font-bold text-white">${car.title}</h3>
-            <p class="mt-2 text-sm text-gray-400">${car.specs}</p>
-          </div>
-          <div class="mt-6 flex items-center justify-between border-t border-white/10 pt-4">
-            <span class="font-display text-2xl font-bold text-white">${car.price}</span>
-            <a href="#contact" class="btn-crimson rounded px-4 py-2 font-display text-xs font-bold uppercase tracking-wider text-white">Запитване</a>
-          </div>
-        </article>
-      `).join("");
-    }
-    renderCars();
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach(b => {
-          b.classList.remove("btn-crimson", "text-white");
-          b.classList.add("border", "border-white/15", "bg-white/5", "text-gray-300");
-        });
-        btn.classList.add("btn-crimson", "text-white");
-        btn.classList.remove("border", "border-white/15", "bg-white/5", "text-gray-300");
-        renderCars(btn.dataset.filter);
-      });
-    });
-
     function updateCalc() {
       const cur = document.getElementById("calc-currency").value;
       const raw = parseFloat(document.getElementById("calc-price").value) || 0;
